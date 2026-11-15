@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-15 — v1.2.0
+
+- Added the lineage & archive policy to README (keep every copy; root file =
+  lineage frontier; deterministic `←`/`↔` source tags for merged sections;
+  merges are owner-gated and snapshot-first). No mandate content changed.
+
 ## 2026-11-15 — v1.1.0
 
 - Docs only; `AGENTS.md` content unchanged since import.

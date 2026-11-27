@@ -1,18 +1,18 @@
-# AGENTS.md
+# agents-md
 
-The April 2026 agent mandate, retained as a provenance exhibit after the symlink moved elsewhere.
+Dated snapshots of an April 2026 agent mandate, kept after the rule file stopped loading anywhere.
 
 **Reviewed 2026-11-27** · 2026-04-22 → 2026-11-15 · 3 commits
 
-- **What it is** — One unchanged rules file, a change ledger, and empty slots for device-specific forks
-- **Focus** — Showing where house rules came from once the maintained base moved to GEMINI.md and opencode-setup
-- **Learning outcome** — Verify borrowed rules mechanically with `grep -E '^## .* [←↔] '` instead of trusting memory
-- **Innovation** — Every adapted heading carries `←` or `↔` with a section number, so borrowings stay auditable after merges
+- **What it is** — A frozen copy of the first Artisan-MTS instruction file, with a change ledger and dated device forks
+- **Focus** — Keeping an obsolete rule set readable for provenance after newer mandates replaced it
+- **Learning outcome** — Trace which rule survived three rewrites by reading one file and its archive
+- **Innovation** — The root stays the moving frontier while `archive/` never advances; merges snapshot first, then edit
 - **Build** — 207 days, 3 commits
 
 ## Screenshots / evidence
 
-No captured visual surface — the repository stores prose only; nothing here renders or runs
+No captured visual surface — a Markdown archive with no renderer, UI, or executable surface
 
 ## Run
 
@@ -24,6 +24,6 @@ ln -sfn ~/Desktop/agents-md/AGENTS.md ~/.config/opencode/AGENTS.md
 
 ## Details
 
-- Fork naming is `<ROOT>.<device>-<YYYY-MM-DD>.md`; `archive/` starts empty
-- Every lineage copy stays byte-identical in its own repo; this clone fronts the April line
-- Merges are owner-gated and snapshot-first, so no source lineage is erased
+- Wiring today resolves to `~/.gemini/GEMINI.md` through the `~/.config/opencode/AGENTS.md` symlink
+- Lineage: AGENTS.md (2026-04) → GEMINI.md (2026-08) → consolidation in opencode-setup and CLAUDE.md
+- Change protocol: propose, quote the exact diff, wait for yes, edit, commit
